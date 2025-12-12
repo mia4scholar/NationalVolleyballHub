@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>National Volleyball Hub</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!--navbar-->
+  <div class="w3-top">
+    <div class="w3-bar w3-white w3-padding w3-card" style="letter-spacing:4px;">
+      <a href="#home" class="w3-bar-item w3-button">NATIONAL VOLLEYBALL HUB</a>
+
+      <!-- Right-sided navbar links. Hide them on small screens -->
+      <div class="w3-right w3-hide-small">
+        <a href="#history" class="w3-bar-item w3-button">History</a>
+        <a href="#rankings" class="w3-bar-item w3-button">Rankings</a>
+        <a href="#teams" class="w3-bar-item w3-button">Teams</a>
+      </div>
+    </div>
+  </div>
+
+
+  <!--header/home-->
+  <header id="home" class="carousel-container">
+
+  <div class="carousel-slide active" style="background-image:url('images/R.jpg')">
+    <div class="carousel-text">
+      <h1>NATIONAL VOLLEYBALL HUB</h1>
+      <p>Explore the history, rankings, and teams of volleyball</p>
+    </div>
+  </div>
+
+  <div class="carousel-slide" style="background-image:url('images/NVBW.jpg')">
+    <div class="carousel-text">
+      <h1>NATIONAL VOLLEYBALL HUB</h1>
+      <p>Explore the history, rankings, and teams of volleyball</p>
+    </div>
+  </div>
+
+  <div class="carousel-slide" style="background-image:url('images/winners.jpg')">
+    <div class="carousel-text">
+      <h1>NATIONAL VOLLEYBALL HUB</h1>
+      <p>Explore the history, rankings, and teams of volleyball</p>
+    </div>
+  </div>
+
+</header>
+</section>
+
+
+<!-- ================= HISTORY ================= -->
+<section id="history">
+  <h2 class="section-title">History of Volleyball</h2>
+
+  <!-- Panel 1 -->
+  <div class="history-panel fade-in">
+    <div class="text">
+      <h1>1895</h1>
+      <h3>The Invention of Volleyball</h3>
+      <p>
+        Volleyball was invented in 1895 by William G. Morgan in Holyoke,
+        Massachusetts. Morgan created the sport as an indoor alternative to
+        basketball that would be less physically demanding while still
+        encouraging teamwork and movement. Originally called <em>mintonette</em>,
+        the game focused on volleying the ball over a net rather than physical
+        contact, making it accessible to a wider range of players.
+      </p>
+    </div>
+    <img src="images/william.jpg" alt="Early volleyball game">
+  </div>
+
+  <!-- Panel 2 -->
+  <div class="history-panel fade-in reverse">
+    <img src="images/fivb.jpeg" alt="FIVB formation">
+    <div class="text">
+      <h1>1947</h1>
+      <h3>Global Expansion & the FIVB</h3>
+      <p>
+        As volleyball continued to grow internationally, the need for a global
+        governing body became clear. In 1947, the Fédération Internationale de
+        Volleyball (FIVB) was founded to standardize rules and organize
+        international competition. The creation of the FIVB helped transform
+        volleyball from a recreational activity into a structured, competitive
+        sport played across multiple continents.
+      </p>
+    </div>
+  </div>
+
+  <!-- Panel 3 -->
+  <div class="history-panel fade-in">
+    <div class="text">
+      <h1>1964</h1>
+      <h3>Olympic Debut</h3>
+      <p>
+        One of the most significant milestones in volleyball history occurred in
+        1964, when the sport officially debuted at the Tokyo Olympic Games.
+        Olympic recognition brought global attention to volleyball and encouraged
+        countries to invest in national teams and training programs. This moment
+        helped elevate the sport’s competitive level and solidify its place in
+        international athletics.
+      </p>
+    </div>
+    <img src="images/old.jpg" alt="Volleyball at the Olympics">
+  </div>
+
+  <!-- Panel 4 (Modern Era – optional but recommended) -->
+  <div class="history-panel fade-in reverse">
+    <img src="images/modern.jpg" alt="Modern volleyball match">
+    <div class="text">
+      <h1>Modern Era</h1>
+      <h3>Volleyball Today</h3>
+      <p>
+        Today, volleyball is played at professional, collegiate, and amateur
+        levels around the world. The sport has evolved through faster gameplay,
+        advanced techniques, and new formats such as beach volleyball.
+        International tournaments, global rankings, and advanced statistics have
+        modernized the game, making volleyball one of the most widely played and
+        watched team sports globally.
+      </p>
+    </div>
+  </div>
+
+</section>
+
+
+
+
+  <section id="teams">
+  <h2 class="section-title">Teams</h2>
+
+  <div class="carousel-wrapper">
+    <button class="carousel-btn" onclick="scrollTeams(-1)">❮</button>
+
+    <div class="teams-carousel" id="teamsCarousel">
+      <!-- Team cards injected here -->
+    </div>
+
+    <button class="carousel-btn" onclick="scrollTeams(1)">❯</button>
+  </div>
+</section>
+
+<!-- TEAM STATS MODAL -->
+<div id="statsModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+
+<footer class="w3-center w3-padding-32 w3-dark-grey">
+  <p>National Volleyball Hub © 2025</p>
+</footer>
+
+  <script src="app.js"></script>
+</body>
+
+
+
+</html>
